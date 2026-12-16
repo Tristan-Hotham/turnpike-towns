@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "Turnpikes and Coaching Towns: England's Turnpike Trusts, Their Surviving Milestones and the Growth of Towns"
+type: dataset
+authors:
+  - family-names: Hotham
+    given-names: Tristan
+    orcid: "https://orcid.org/0000-0003-4931-9349"
+    affiliation: "Independent researcher"
+doi: "10.5281/zenodo.23729648"
+url: "https://maps.tristanhotham.com/turnpike-towns/"
+repository-code: "https://github.com/Tristan-Hotham/turnpike-towns"
+license: CC-BY-SA-4.0
+keywords:
+  - "turnpike trusts"
+  - "turnpike roads"
+  - "milestones"
+  - "toll houses"
+  - "coaching"
+  - "transport history"
+  - "urban growth"
+  - "England"
+  - "Wikidata"
+  - "OpenStreetMap"
